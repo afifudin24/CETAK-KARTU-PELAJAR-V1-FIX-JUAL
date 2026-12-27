@@ -1,6 +1,6 @@
-# Panduan Instalasi & Aktivasi Lisensi — Cetakin ID (Kartu Pelajar & ID Card `.exe`)
+# Panduan Instalasi, Demo 24 Jam & Aktivasi Lisensi — Cetakin ID (`.exe`)
 
-Panduan ini khusus bagi **pembeli** yang menggunakan file installer tertutup **`Cetakin-Kartu-Pelajar-Setup.exe`** di komputer Windows 10/11 (tanpa perlu install Node.js atau coding manual).
+Panduan ini khusus bagi **pembeli** yang menggunakan file installer tertutup **`Cetakin-ID-Setup.exe`** di komputer Windows 10/11 (tanpa perlu install Node.js atau coding manual).
 
 ---
 
@@ -16,20 +16,19 @@ Panduan ini khusus bagi **pembeli** yang menggunakan file installer tertutup **`
 ---
 
 ## 2. Langkah Instalasi
-1. Klik dua kali file **`Cetakin-Kartu-Pelajar-Setup.exe`**.
+1. Klik dua kali file **`Cetakin-ID-Setup.exe`** (berikon **Cetakin ID** hijau–emas).
    - Jika muncul peringatan Windows SmartScreen (*Windows protected your PC*), klik **More info → Run anyway** (normal untuk installer aplikasi lokal baru tanpa sertifikat berbayar).
-2. Lokasi instalasi default: `%LOCALAPPDATA%\CetakinKartuPelajar\`.
-3. Pastikan centang **"Jalankan aplikasi setelah instalasi selesai"** aktif, lalu klik **Install Sekarang**.
-4. Tunggu hingga proses ekstraksi selesai. Shortcut **Cetakin Kartu Pelajar** otomatis dibuat di **Desktop** dan **Start Menu**.
+2. Lokasi instalasi default: `%LOCALAPPDATA%\CetakinID\`.
+3. Pastikan centang **"Jalankan Cetakin ID setelah instalasi selesai"** aktif, lalu klik **Install Sekarang**.
+4. Tunggu hingga proses ekstraksi selesai. Shortcut berikon **Cetakin ID** otomatis dibuat di **Desktop** dan **Start Menu → Cetakin ID** (lengkap dengan menu **Uninstall Cetakin ID**).
 
 ---
 
-## 3. Aktivasi Lisensi Pertama Kali (Wajib Online)
-1. Saat pertama kali terbuka, aplikasi otomatis menampilkan halaman **Aktivasi Lisensi**.
-2. Pastikan komputer terhubung ke internet.
-3. Masukkan **Kode Lisensi** Anda (contoh: `SEKOLAH-2026-XXXXX` atau `CETAK-2026-XXXXX`), lalu klik **Aktifkan Lisensi Sekarang**.
-4. Sistem memverifikasi kode lisensi & kuota perangkat ke server resmi.
-5. Setelah berhasil, bukti aktivasi tersimpan terenkripsi secara lokal di komputer Anda. **Mulai saat itu, aplikasi berjalan 100% OFFLINE tanpa perlu internet lagi!**
+## 3. Coba Demo Gratis (24 Jam) atau Aktivasi Lisensi (Wajib Online 1×)
+1. Saat pertama kali terbuka, aplikasi menampilkan halaman **Aktivasi Lisensi**.
+2. Pastikan komputer terhubung internet:
+   - **Sudah punya kode lisensi:** masukkan kode (`SEKOLAH-...` / `CETAK-...` / `BERES-...`) lalu klik **Aktifkan Lisensi Sekarang**. Setelah aktif, aplikasi berjalan **100% offline**!
+   - **Ingin coba dulu:** klik **Coba Demo Gratis (24 Jam)** *(1× per perangkat; batasan demo: maks **5 siswa**, **1 template**, cetak maks **2 kartu** 150 DPI ber-watermark, tanpa backup ZIP)*. Setelah 24 jam berakhir, masukkan kode lisensi resmi untuk melanjutkan — data percobaan Anda tetap aman!
 
 ---
 
@@ -40,7 +39,7 @@ Panduan ini khusus bagi **pembeli** yang menggunakan file installer tertutup **`
    - *Pada Paket Jasa Cetak & Terima Beres, identitas sekolah dapat diubah bebas untuk banyak klien.*
 3. **Kunci ID Unik Siswa:** default `nis` (opsi `nisn` atau custom).
 4. **Konfirmasi QR & DPI:** pilih mode default QR (`json_selected`, `url_column`, atau `off`), resolusi cetak (`300 DPI`), lalu selesai.
-5. Untuk membuka kembali aplikasi di hari berikutnya, cukup klik shortcut **Cetakin Kartu Pelajar** di Desktop. Aplikasi berjalan diam di system tray (klik kanan ikon tray untuk *Buka Aplikasi*, *Buka Folder Data & Backup*, atau *Tutup Aplikasi*).
+- Untuk membuka kembali aplikasi di hari berikutnya, cukup klik ikon **Cetakin ID** di Desktop atau Start Menu. Aplikasi berjalan diam di system tray (klik kanan ikon tray untuk *Buka Cetakin ID*, *Buka Folder Data & Backup*, *Uninstall Cetakin ID*, atau *Tutup Aplikasi*).
 
 ---
 
@@ -56,4 +55,4 @@ Panduan ini khusus bagi **pembeli** yang menggunakan file installer tertutup **`
 ## 6. Pemecahan Masalah & Ganti Perangkat
 - **Gagal aktivasi (offline / timeout):** periksa koneksi internet/firewall, lalu coba klik ulang.
 - **Kuota perangkat penuh (`DEVICE_LIMIT`):** hubungi penjual untuk mereset perangkat lama sebelum mengaktifkan di laptop baru.
-- **Uninstall aman:** jalankan `Uninstall.exe` di folder instalasi. Folder `data/` (database siswa & arsip backup) **tidak ikut terhapus** demi keamanan data Anda.
+- **Uninstall mudah & aman:** buka **Windows Settings → Apps → Cetakin ID → Uninstall**, atau lewat **Start Menu → Cetakin ID → Uninstall Cetakin ID**, atau klik kanan ikon tray. Folder `data/` (database siswa & arsip backup) **tidak ikut terhapus** demi keamanan data Anda.

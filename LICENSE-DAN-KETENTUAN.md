@@ -1,6 +1,6 @@
 # Lisensi & Ketentuan Penggunaan — Cetakin ID (Edisi Installer Tertutup)
 
-- **Produk:** **`Cetakin ID v1.1`** — Installer Windows tertutup `Cetakin-Kartu-Pelajar-Setup.exe` (tanpa source code mentah).
+- **Produk:** **`Cetakin ID v1.1`** — Installer Windows tertutup `Cetakin-ID-Setup.exe` (tanpa source code mentah, mendukung **Coba Demo Gratis 24 Jam** terbatas 1× per perangkat).
 - **Aktivasi:** Wajib koneksi internet **1× saat aktivasi pertama** menggunakan kode lisensi resmi via server Supabase penjual. Setelah aktif, aplikasi berjalan **100% offline**.
 - **Harga Awal:** Dapat dilakukan penawaran / negosiasi sesuai kebutuhan instansi atau usaha percetakan.
 
