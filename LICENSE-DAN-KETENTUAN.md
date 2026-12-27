@@ -1,15 +1,15 @@
-# Lisensi & Ketentuan Penggunaan — Cetakin Kartu Pelajar (Edisi Installer Tertutup)
+# Lisensi & Ketentuan Penggunaan — Cetakin ID (Edisi Installer Tertutup)
 
-- **Produk:** Installer Windows tertutup `Cetakin-Kartu-Pelajar-Setup.exe` (tanpa source code mentah).
+- **Produk:** **`Cetakin ID v1.1`** — Installer Windows tertutup `Cetakin-Kartu-Pelajar-Setup.exe` (tanpa source code mentah).
 - **Aktivasi:** Wajib koneksi internet **1× saat aktivasi pertama** menggunakan kode lisensi resmi via server Supabase penjual. Setelah aktif, aplikasi berjalan **100% offline**.
-- **Harga:** Fleksibel / dapat dinegosiasikan sesuai kebutuhan instansi atau usaha percetakan.
+- **Harga Awal:** Dapat dilakukan penawaran / negosiasi sesuai kebutuhan instansi atau usaha percetakan.
 
-## Perbedaan Teknis & Hak Pakai per Paket
-| Paket | Prefix Kode | Kuota Perangkat | Identitas Sekolah | Kegunaan |
-| --- | --- | --- | --- | --- |
-| **Paket Sekolah** | `SEKOLAH-` | 1 PC/laptop | **Terkunci 1 instansi** setelah setup awal | Penggunaan internal 1 sekolah/madrasah |
-| **Paket Jasa Cetak** | `CETAK-` | 2 PC/laptop | **Bebas ganti / multi-klien** | Usaha percetakan & vendor kartu |
-| **Paket Terima Beres** | `BERES-` | 2 PC/laptop | **Bebas ganti / multi-klien** | Sama dengan Jasa Cetak + instalasi remote & panduan awal |
+## Perbedaan Harga, Teknis, Bonus & Hak Pakai per Paket
+| Paket | Harga Awal | Prefix Kode | Kuota Perangkat | Identitas Sekolah | Bonus yang Didapat |
+| --- | --- | --- | --- | --- | --- |
+| **Paket Sekolah** | **Rp 250.000** *(bisa penawaran)* | `SEKOLAH-` | **1 PC/laptop** | **Terkunci 1 instansi** setelah setup awal | Template Excel Impor + Checklist Cetak CR80 + Panduan & Demo PDF *(tanpa Kit Promosi Jasa Cetak)* |
+| **Paket Usaha / Jasa Cetak** | **Rp 350.000** *(bisa penawaran)* | `CETAK-` | **2 PC/laptop** | **Bebas ganti / multi-klien** | Semua bonus Paket Sekolah **+ Bonus Kit Promosi Jasa Cetak** |
+| **Paket Terima Beres** | **Penawaran** *(basis Paket Usaha)* | `BERES-` | **2 PC/laptop** | **Bebas ganti / multi-klien** | Sama dengan Paket Usaha **+ instalasi remote 1× & panduan awal** |
 
 ## Ketentuan Umum
 - Pembeli dilarang membagikan kode lisensi, membongkar proteksi installer, atau memperjualbelikan ulang installer aplikasi tanpa izin tertulis.
