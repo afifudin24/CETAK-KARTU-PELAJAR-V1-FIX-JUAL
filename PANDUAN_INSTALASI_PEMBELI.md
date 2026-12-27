@@ -1,4 +1,4 @@
-# Panduan Instalasi & Aktivasi Lisensi — Cetakin Kartu Pelajar (Edisi Installer `.exe`)
+# Panduan Instalasi & Aktivasi Lisensi — Cetakin ID (Kartu Pelajar & ID Card `.exe`)
 
 Panduan ini khusus bagi **pembeli** yang menggunakan file installer tertutup **`Cetakin-Kartu-Pelajar-Setup.exe`** di komputer Windows 10/11 (tanpa perlu install Node.js atau coding manual).
 
@@ -44,8 +44,9 @@ Panduan ini khusus bagi **pembeli** yang menggunakan file installer tertutup **`
 
 ---
 
-## 5. Cetak Presisi CR80 & Backup Data
-- Gunakan tombol **Media Cetak Sistem** atau **Simpan PDF (300 / 400 DPI)** di menu `/print` agar ukuran **85.6 × 54 mm** terkunci presisi.
+## 5. Orientasi Kartu (Landscape & Portrait), Cetak PDF & Backup
+- **Desainer Kartu (`/designer`):** klik tombol **Landscape (`85.6 × 54 mm`)** untuk kartu pelajar/anggota, atau **Portrait (`54 × 85.6 mm`)** untuk **ID Card** kantor/panitia/event. Sistem otomatis menawarkan layout preset rapi sesuai orientasi!
+- **Cetak CR80 (`/print`):** pilih orientasi (*Ikuti Template* / *Landscape* / *Portrait* — pada Portrait A4 otomatis muat **3×3 = 9 ID Card/lbr**), gunakan tombol **Media Cetak Sistem** atau **Simpan PDF (300 / 400 DPI)** agar ukuran terkunci presisi.
 - Atur **Margin & Jarak Horizontal/Vertikal** sesuai kebutuhan gunting/laminasi (tersedia preset *Standar Rapi 10/lbr*, *Lega Mudah Gunting 8/lbr*, dan *Lipat Tengah Rapat 10/lbr*).
 - Saat mencetak PDF, selalu pilih skala **Actual Size / 100%**.
 - Lakukan backup rutin di menu **Backup & Restore** (simpan file `.zip` ke flashdisk/cloud pribadi).
