@@ -21,3 +21,4 @@ Terima kasih telah membeli **Cetakin ID** (Kartu Pelajar Landscape & ID Card Por
 | `LICENSE-DAN-KETENTUAN.md` | Ketentuan lisensi pemakaian sesuai paket pembelian. |
 | `bonus/BONUS-Template-Impor-Siswa.xlsx` | Template Excel impor massal siap isi. |
 | `bonus/BONUS-Checklist-Persiapan-Cetak.pdf` | Checklist 1 halaman siap cetak agar kartu CR80 selalu presisi. |
+| `bonus/BONUS-Kit-Promosi-Jasa-Cetak/` | **Bonus Kit Promosi Jasa Cetak ID Card & Kartu Pelajar**: copywriting siap pakai, poster 1:1 & story 9:16, flyer A5 siap cetak, pricelist 1:1, carousel 5 slide, kalkulator harga & profit (Excel), serta template invoice/SPK/ACC cetak. |
